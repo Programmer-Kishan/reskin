@@ -1,0 +1,5 @@
+{
+    "name": "reskin",
+    "version": "0.1.0",
+    "description": "Customize how Claude Code looks. Switch themes with /look or create your own with /customize."
+}
