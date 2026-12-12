@@ -1,12 +1,7 @@
 import type { Register } from 'claude-code'
+import { fiveLeaf } from "../themes/five-leaf"
 
-const words = {
-    requesting: "Opening the grimoire",
-    thinking: 'Gathering mana',
-    responding: "Surpassing my limits",
-    "tool-input": "Drawing the blade",
-    "tool-use": "Unleashing anti-magic"
-}
+const words = fiveLeaf.spinnerWords
 
 export const registerSpinner: Register = on => {
     on("ui.render", { component: 'Spinner' }, ($, e, next) => {
